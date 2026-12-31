@@ -1,0 +1,11 @@
+name: WishCloud
+version: 1.0
+main: ru.wave.WishCloudPlugin
+api-version: '1.20'
+commands:
+  wish:
+    description: Выдача свитка «Облако желаний»
+    permission: wish.use
+permissions:
+  wish.use:
+    default: op
